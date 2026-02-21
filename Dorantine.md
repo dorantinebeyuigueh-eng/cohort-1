@@ -1,1 +1,3 @@
-A smart school management system 
+SMARTECOLE
+
+A smart school data management system 
